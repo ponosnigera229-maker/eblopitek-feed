@@ -1,5 +1,5 @@
 TRAPECIA-FEED-V1
-user=vortexx
-lease=1800120914
+user=*
+lease=0
 revoked=0
-sig=ozSehTpkqfo5l5VHM6JTY4DI1v/P48jFtsda3Yfz9/GeHJ0JR7CrSa0tiSou7Bt+fhZByBF9piF1j4qm+ZF//A==
+sig=qqRzGFaxe8EjE7VvaKAS2GVN0/norEQleDWrA1CjpgNer3lwXdM6iVQj9T5GtpER/45Ns3ubBrXiPK+j8s8sZQ==
