@@ -2,4 +2,4 @@ TRAPECIA-FEED-V1
 user=*
 lease=0
 revoked=0
-sig=qqRzGFaxe8EjE7VvaKAS2GVN0/norEQleDWrA1CjpgNer3lwXdM6iVQj9T5GtpER/45Ns3ubBrXiPK+j8s8sZQ==
+sig=o4An27vFajzRIWqr8dKvM7e37az1rANkI3USqc5EJ31KuALkA/ytLRRK9yMUK3kFc8OtHzRbCp5ZUElITHEFHg==
