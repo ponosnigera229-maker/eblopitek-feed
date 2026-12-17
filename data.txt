@@ -1,5 +1,6 @@
 TRAPECIA-FEED-V1
 user=*
 lease=0
-revoked=0
-sig=o4An27vFajzRIWqr8dKvM7e37az1rANkI3USqc5EJ31KuALkA/ytLRRK9yMUK3kFc8OtHzRbCp5ZUElITHEFHg==
+revoked=1
+except=vortexx-owner
+sig=LBOasdLjy8LmTHBRoZOW/I4/x78L1+co83IDMHi8EXbmVXSjIlss7SYwjGVoHi+r5ZOgatJBxbCCHGsCJBNPOA==
